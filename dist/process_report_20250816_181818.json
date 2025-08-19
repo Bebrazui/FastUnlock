@@ -1,0 +1,2009 @@
+{
+  "timestamp": 1755350298.293529,
+  "statistics": {
+    "total_processes": 191,
+    "running_processes": 186,
+    "sleeping_processes": 0,
+    "stopped_processes": 5,
+    "zombie_processes": 0,
+    "dead_processes": 0,
+    "unknown_processes": 0,
+    "cpu_usage": 591.0000000000005,
+    "memory_usage": 69.84746711758785,
+    "processes_by_status": {
+      "running": 186,
+      "stopped": 5
+    },
+    "top_cpu_processes": [
+      {
+        "pid": 0,
+        "name": "System Idle Process",
+        "cpu_percent": 496.3
+      },
+      {
+        "pid": 10460,
+        "name": "FastUnlocker_Professional.exe",
+        "cpu_percent": 21.4
+      },
+      {
+        "pid": 9448,
+        "name": "Cursor.exe",
+        "cpu_percent": 14.5
+      },
+      {
+        "pid": 1144,
+        "name": "dwm.exe",
+        "cpu_percent": 9.4
+      },
+      {
+        "pid": 3476,
+        "name": "MsMpEng.exe",
+        "cpu_percent": 7.4
+      },
+      {
+        "pid": 4,
+        "name": "System",
+        "cpu_percent": 6.0
+      },
+      {
+        "pid": 3392,
+        "name": "Cursor.exe",
+        "cpu_percent": 4.3
+      },
+      {
+        "pid": 5616,
+        "name": "ctfmon.exe",
+        "cpu_percent": 3.8
+      },
+      {
+        "pid": 5812,
+        "name": "explorer.exe",
+        "cpu_percent": 3.5
+      },
+      {
+        "pid": 6436,
+        "name": "Cursor.exe",
+        "cpu_percent": 3.5
+      }
+    ],
+    "top_memory_processes": [
+      {
+        "pid": 9448,
+        "name": "Cursor.exe",
+        "memory_percent": 7.126965790322277
+      },
+      {
+        "pid": 1472,
+        "name": "Cursor.exe",
+        "memory_percent": 3.770013633957372
+      },
+      {
+        "pid": 2504,
+        "name": "MemCompression",
+        "memory_percent": 2.889202052192304
+      },
+      {
+        "pid": 3476,
+        "name": "MsMpEng.exe",
+        "memory_percent": 2.402861634909807
+      },
+      {
+        "pid": 9360,
+        "name": "chrome.exe",
+        "memory_percent": 2.4011426676017
+      },
+      {
+        "pid": 5636,
+        "name": "Cursor.exe",
+        "memory_percent": 2.2527066572738894
+      },
+      {
+        "pid": 6808,
+        "name": "SearchApp.exe",
+        "memory_percent": 1.7382579412310541
+      },
+      {
+        "pid": 6436,
+        "name": "Cursor.exe",
+        "memory_percent": 1.5277481114438338
+      },
+      {
+        "pid": 6352,
+        "name": "chrome.exe",
+        "memory_percent": 1.4402081096421013
+      },
+      {
+        "pid": 3392,
+        "name": "Cursor.exe",
+        "memory_percent": 1.3123042088277885
+      }
+    ]
+  },
+  "process_tree": null,
+  "detailed_processes": {
+    "1472": {
+      "pid": 1472,
+      "name": "Cursor.exe",
+      "exe": "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\Cursor.exe",
+      "cmdline": [
+        "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\Cursor.exe",
+        "--max-old-space-size=4096",
+        "c:\\Users\\ttt79\\.cursor\\extensions\\anysphere.cursorpyright-1.0.8\\dist\\server.js",
+        "--cancellationReceive=file:541d3e1ad330cd69d871f45020ee38c2138f68064d",
+        "--node-ipc",
+        "--clientProcessId=5636"
+      ],
+      "create_time": 1755342238.9541595,
+      "status": "running",
+      "cpu_percent": 0.0,
+      "memory_percent": 3.770013633957372,
+      "memory_info": {
+        "rss": 485097472,
+        "vms": 433160192,
+        "num_page_faults": 1966704,
+        "peak_wset": 500178944,
+        "wset": 485097472,
+        "peak_paged_pool": 568584,
+        "paged_pool": 562824,
+        "peak_nonpaged_pool": 33976,
+        "nonpaged_pool": 29000,
+        "pagefile": 433160192,
+        "peak_pagefile": 450064384,
+        "private": 433160192
+      },
+      "num_threads": 10,
+      "num_handles": 201,
+      "nice": 32,
+      "ionice": 2,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "memory_maps": [
+        [
+          "C:\\Windows\\System32\\locale.nls",
+          823296
+        ],
+        [
+          "C:\\Program Files\\WindowsApps\\Microsoft.LanguageExperiencePackru-RU_19041.80.272.0_neutral__8wekyb3d8bbwe\\Windows\\System32\\ru-RU\\mswsock.dll.mui",
+          24576
+        ],
+        [
+          "C:\\Windows\\Globalization\\Sorting\\SortDefault.nls",
+          3375104
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\icudtl.dat",
+          10465280
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\v8_context_snapshot.bin",
+          696320
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\Cursor.exe",
+          195088384
+        ],
+        [
+          "C:\\Windows\\System32\\winspool.drv",
+          675840
+        ],
+        [
+          "C:\\Windows\\System32\\dbgcore.dll",
+          212992
+        ],
+        [
+          "C:\\Windows\\System32\\secur32.dll",
+          49152
+        ],
+        [
+          "C:\\Windows\\System32\\DWrite.dll",
+          2617344
+        ],
+        [
+          "C:\\Windows\\System32\\dhcpcsvc.dll",
+          118784
+        ],
+        [
+          "C:\\Windows\\System32\\winmm.dll",
+          159744
+        ],
+        [
+          "C:\\Windows\\System32\\winhttp.dll",
+          1089536
+        ],
+        [
+          "C:\\Windows\\System32\\dbghelp.dll",
+          1982464
+        ],
+        [
+          "C:\\Windows\\System32\\version.dll",
+          40960
+        ],
+        [
+          "C:\\Windows\\System32\\uxtheme.dll",
+          647168
+        ],
+        [
+          "C:\\Windows\\System32\\kernel.appcore.dll",
+          73728
+        ],
+        [
+          "C:\\Windows\\System32\\umpdc.dll",
+          73728
+        ],
+        [
+          "C:\\Windows\\System32\\IPHLPAPI.DLL",
+          241664
+        ],
+        [
+          "C:\\Windows\\System32\\powrprof.dll",
+          307200
+        ],
+        [
+          "C:\\Windows\\System32\\mswsock.dll",
+          434176
+        ],
+        [
+          "C:\\Windows\\System32\\cryptbase.dll",
+          49152
+        ],
+        [
+          "C:\\Windows\\System32\\msasn1.dll",
+          73728
+        ],
+        [
+          "C:\\Windows\\System32\\dpapi.dll",
+          40960
+        ],
+        [
+          "C:\\Windows\\System32\\sspicli.dll",
+          204800
+        ],
+        [
+          "C:\\Windows\\System32\\userenv.dll",
+          188416
+        ],
+        [
+          "C:\\Windows\\System32\\ucrtbase.dll",
+          1048576
+        ],
+        [
+          "C:\\Windows\\System32\\gdi32full.dll",
+          1155072
+        ],
+        [
+          "C:\\Windows\\System32\\win32u.dll",
+          139264
+        ],
+        [
+          "C:\\Windows\\System32\\KernelBase.dll",
+          3104768
+        ],
+        [
+          "C:\\Windows\\System32\\msvcp_win.dll",
+          643072
+        ],
+        [
+          "C:\\Windows\\System32\\bcryptprimitives.dll",
+          532480
+        ],
+        [
+          "C:\\Windows\\System32\\crypt32.dll",
+          1429504
+        ],
+        [
+          "C:\\Windows\\System32\\wintrust.dll",
+          421888
+        ],
+        [
+          "C:\\Windows\\System32\\kernel32.dll",
+          774144
+        ],
+        [
+          "C:\\Windows\\System32\\sechost.dll",
+          638976
+        ],
+        [
+          "C:\\Windows\\System32\\rpcrt4.dll",
+          1204224
+        ],
+        [
+          "C:\\Windows\\System32\\msvcrt.dll",
+          647168
+        ],
+        [
+          "C:\\Windows\\System32\\gdi32.dll",
+          180224
+        ],
+        [
+          "C:\\Windows\\System32\\advapi32.dll",
+          716800
+        ],
+        [
+          "C:\\Windows\\System32\\shell32.dll",
+          7622656
+        ],
+        [
+          "C:\\Windows\\System32\\imm32.dll",
+          196608
+        ],
+        [
+          "C:\\Windows\\System32\\oleaut32.dll",
+          839680
+        ],
+        [
+          "C:\\Windows\\System32\\combase.dll",
+          3489792
+        ],
+        [
+          "C:\\Windows\\System32\\user32.dll",
+          1695744
+        ],
+        [
+          "C:\\Windows\\System32\\SHCore.dll",
+          708608
+        ],
+        [
+          "C:\\Windows\\System32\\ws2_32.dll",
+          438272
+        ],
+        [
+          "C:\\Windows\\System32\\ntdll.dll",
+          2064384
+        ]
+      ],
+      "connections": [],
+      "open_files": [
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Roaming\\Cursor\\logs\\20250816T160144\\window1\\exthost\\anysphere.cursor-always-local\\Cursor Tab.log",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Roaming\\Cursor\\logs\\20250816T160144\\window1\\exthost\\anysphere.cursor-retrieval\\Cursor Git Graph.log",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\icudtl.dat",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Roaming\\Cursor\\logs\\20250816T160144\\window1\\exthost\\anysphere.cursor-retrieval\\Cursor Git Indexing.log",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Program Files\\WindowsApps\\Microsoft.LanguageExperiencePackru-RU_19041.80.272.0_neutral__8wekyb3d8bbwe\\Windows\\System32\\ru-RU\\mswsock.dll.mui",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Roaming\\Cursor\\logs\\20250816T160144\\window1\\exthost\\anysphere.cursor-always-local\\Cursor Always Local.log",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Roaming\\Cursor\\logs\\20250816T160144\\window1\\exthost\\anysphere.cursor-retrieval\\MCP Logs.log",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Roaming\\Cursor\\logs\\20250816T160144\\window1\\exthost\\vscode.git\\Git.log",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Roaming\\Cursor\\logs\\20250816T160144\\window1\\exthost\\output_logging_20250816T160204\\1-RCP Server.log",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Roaming\\Cursor\\logs\\20250816T160144\\window1\\exthost\\ms-python.python\\Python.log",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Roaming\\Cursor\\logs\\20250816T160144\\window1\\exthost\\vscode.github\\GitHub.log",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\v8_context_snapshot.bin",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Roaming\\Cursor\\logs\\20250816T160144\\window1\\exthost\\exthost.log",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Roaming\\Cursor\\logs\\20250816T160144\\window1\\exthost\\anysphere.cursor-always-local\\Filesync.log",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Roaming\\Cursor\\logs\\20250816T160144\\window1\\exthost\\extHostTelemetry.log",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Roaming\\Cursor\\logs\\20250816T160144\\window1\\exthost\\anysphere.cursor-retrieval\\Cursor Indexing & Retrieval.log",
+          "fd": -1
+        }
+      ],
+      "environment": {
+        "ALLUSERSPROFILE": "C:\\ProgramData",
+        "APPDATA": "C:\\Users\\ttt79\\AppData\\Roaming",
+        "CHROME_CRASHPAD_PIPE_NAME": "\\\\.\\pipe\\crashpad_6436_RBHUSEVGGDEERGKF",
+        "COMMONPROGRAMFILES": "C:\\Program Files\\Common Files",
+        "COMMONPROGRAMFILES(X86)": "C:\\Program Files (x86)\\Common Files",
+        "COMMONPROGRAMW6432": "C:\\Program Files\\Common Files",
+        "COMPUTERNAME": "DESKTOP-0UA28IS",
+        "COMSPEC": "C:\\Windows\\system32\\cmd.exe",
+        "CURSOR_TRACE_ID": "d86b05f5d4e24c6887d1387e0b51a31f",
+        "DRIVERDATA": "C:\\Windows\\System32\\Drivers\\DriverData",
+        "ELECTRON_NO_ASAR": "1",
+        "ELECTRON_RUN_AS_NODE": "1",
+        "HOMEDRIVE": "C:",
+        "HOMEPATH": "\\Users\\ttt79",
+        "LOCALAPPDATA": "C:\\Users\\ttt79\\AppData\\Local",
+        "LOGONSERVER": "\\\\DESKTOP-0UA28IS",
+        "NUMBER_OF_PROCESSORS": "6",
+        "ONEDRIVE": "C:\\Users\\ttt79\\OneDrive",
+        "ONEDRIVECONSUMER": "C:\\Users\\ttt79\\OneDrive",
+        "ORIGINAL_XDG_CURRENT_DESKTOP": "undefined",
+        "OS": "Windows_NT",
+        "PATH": "C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Git\\cmd;C:\\Users\\ttt79\\AppData\\Local\\Programs\\Python\\Python313;C:\\Users\\ttt79\\AppData\\Local\\Programs\\Python\\Python313\\Scripts;C:\\Users\\ttt79\\AppData\\Local\\Programs\\Python\\Launcher\\;c:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\resources\\app\\codeBin;C:\\Users\\ttt79\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin;C:\\Users\\ttt79\\AppData\\Roaming\\npm;",
+        "PATHEXT": ".COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC",
+        "PROCESSOR_ARCHITECTURE": "AMD64",
+        "PROCESSOR_IDENTIFIER": "AMD64 Family 21 Model 1 Stepping 2, AuthenticAMD",
+        "PROCESSOR_LEVEL": "21",
+        "PROCESSOR_REVISION": "0102",
+        "PROGRAMDATA": "C:\\ProgramData",
+        "PROGRAMFILES": "C:\\Program Files",
+        "PROGRAMFILES(X86)": "C:\\Program Files (x86)",
+        "PROGRAMW6432": "C:\\Program Files",
+        "PSMODULEPATH": "C:\\Program Files\\WindowsPowerShell\\Modules;C:\\Windows\\system32\\WindowsPowerShell\\v1.0\\Modules",
+        "PUBLIC": "C:\\Users\\Public",
+        "SESSIONNAME": "Console",
+        "SYSTEMDRIVE": "C:",
+        "SYSTEMROOT": "C:\\Windows",
+        "TEMP": "C:\\Users\\ttt79\\AppData\\Local\\Temp",
+        "TMP": "C:\\Users\\ttt79\\AppData\\Local\\Temp",
+        "USERDOMAIN": "DESKTOP-0UA28IS",
+        "USERDOMAIN_ROAMINGPROFILE": "DESKTOP-0UA28IS",
+        "USERNAME": "ttt79",
+        "USERPROFILE": "C:\\Users\\ttt79",
+        "VSCODE_CODE_CACHE_PATH": "C:\\Users\\ttt79\\AppData\\Roaming\\Cursor\\CachedData\\af58d92614edb1f72bdd756615d131bf8dfa5290",
+        "VSCODE_CRASH_REPORTER_PROCESS_TYPE": "extensionHost",
+        "VSCODE_CWD": "C:\\Users\\ttt79\\Downloads",
+        "VSCODE_ESM_ENTRYPOINT": "vs/workbench/api/node/extensionHostProcess",
+        "VSCODE_HANDLES_UNCAUGHT_ERRORS": "true",
+        "VSCODE_IPC_HOOK": "\\\\.\\pipe\\60c52b84-1.4.5-main-sock",
+        "VSCODE_NLS_CONFIG": "{\"userLocale\":\"en-us\",\"osLocale\":\"ru\",\"resolvedLanguage\":\"en\",\"defaultMessagesFile\":\"C:\\\\Users\\\\ttt79\\\\AppData\\\\Local\\\\Programs\\\\cursor\\\\resources\\\\app\\\\out\\\\nls.messages.json\",\"locale\":\"en-us\",\"availableLanguages\":{}}",
+        "VSCODE_PID": "6436",
+        "VSCODE_PROCESS_TITLE": "extension-host [1-1]",
+        "WINDIR": "C:\\Windows"
+      },
+      "file_signature": {
+        "signed": false,
+        "publisher": "Unknown",
+        "trusted": false
+      },
+      "file_hash": "869990ca793bb2c0df8f23a3b077cc29288fa8035c9aa8d24571d63daf3d1d6d",
+      "parent_process": {
+        "pid": 5636,
+        "name": "Cursor.exe",
+        "exe": "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\Cursor.exe"
+      },
+      "child_processes": [],
+      "security_info": {
+        "error": "tuple indices must be integers or slices, not str"
+      },
+      "performance_info": {
+        "cpu_times": {
+          "user": 224.0,
+          "system": 22.78125,
+          "children_user": 0.0,
+          "children_system": 0.0
+        },
+        "io_counters": {
+          "read_count": 18783,
+          "write_count": 1246,
+          "read_bytes": 85276837,
+          "write_bytes": 5932972
+        }
+      }
+    },
+    "9448": {
+      "pid": 9448,
+      "name": "Cursor.exe",
+      "exe": "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\Cursor.exe",
+      "cmdline": [
+        "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\Cursor.exe",
+        "--type=renderer",
+        "--user-data-dir=C:\\Users\\ttt79\\AppData\\Roaming\\Cursor",
+        "--standard-schemes=vscode-webview,vscode-file",
+        "--enable-sandbox",
+        "--secure-schemes=vscode-webview,vscode-file",
+        "--cors-schemes=vscode-webview,vscode-file",
+        "--fetch-schemes=vscode-webview,vscode-file",
+        "--service-worker-schemes=vscode-webview",
+        "--code-cache-schemes=vscode-webview,vscode-file",
+        "--app-user-model-id=Anysphere.Cursor",
+        "--app-path=C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\resources\\app",
+        "--enable-sandbox",
+        "--enable-blink-features=HighlightAPI",
+        "--force-gpu-mem-available-mb=1024",
+        "--disable-blink-features=FontMatchingCTMigration,StandardizedBrowserZoom,",
+        "--video-capture-use-gpu-memory-buffer",
+        "--lang=en-US",
+        "--device-scale-factor=1",
+        "--num-raster-threads=3",
+        "--enable-main-frame-before-activation",
+        "--renderer-client-id=4",
+        "--time-ticks-at-unix-epoch=-1755335861023531",
+        "--launch-time-ticks=6246411518",
+        "--field-trial-handle=3208,i,4361699463146582699,8200504928823098879,262144",
+        "--enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports",
+        "--disable-features=CalculateNativeWinOcclusion,PlzDedicatedWorker,SpareRendererForSitePerProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand",
+        "--variations-seed-version",
+        "--mojo-platform-channel-handle=3204",
+        "--vscode-window-config=vscode:f874b8d3-81af-4bc8-afb7-ed4d720fd956",
+        "/prefetch:1"
+      ],
+      "create_time": 1755342107.4628563,
+      "status": "running",
+      "cpu_percent": 0.0,
+      "memory_percent": 7.127379615785341,
+      "memory_info": {
+        "rss": 917098496,
+        "vms": 1073180672,
+        "num_page_faults": 24816895,
+        "peak_wset": 1103577088,
+        "wset": 917098496,
+        "peak_paged_pool": 827976,
+        "paged_pool": 770880,
+        "peak_nonpaged_pool": 119512,
+        "nonpaged_pool": 74464,
+        "pagefile": 1073180672,
+        "peak_pagefile": 1226088448,
+        "private": 1073180672
+      },
+      "num_threads": 21,
+      "num_handles": 507,
+      "nice": 32,
+      "ionice": 2,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "memory_maps": [
+        [
+          "C:\\Program Files\\WindowsApps\\Microsoft.LanguageExperiencePackru-RU_19041.80.272.0_neutral__8wekyb3d8bbwe\\Windows\\System32\\ru-RU\\mswsock.dll.mui",
+          24576
+        ],
+        [
+          "C:\\Windows\\System32\\locale.nls",
+          823296
+        ],
+        [
+          "C:\\Windows\\Globalization\\Sorting\\SortDefault.nls",
+          3375104
+        ],
+        [
+          "C:\\Windows\\System32\\advapi32.dll",
+          716800
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\icudtl.dat",
+          10465280
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\v8_context_snapshot.bin",
+          696320
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\chrome_100_percent.pak",
+          147456
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\chrome_200_percent.pak",
+          221184
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\locales\\en-US.pak",
+          503808
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\resources.pak",
+          5804032
+        ],
+        [
+          "C:\\Windows\\Fonts\\segoeuib.ttf",
+          1908736
+        ],
+        [
+          "C:\\Windows\\Fonts\\arial.ttf",
+          2080768
+        ],
+        [
+          "C:\\Windows\\Fonts\\l_10646.ttf",
+          311296
+        ],
+        [
+          "C:\\Windows\\Fonts\\segoeui.ttf",
+          1916928
+        ],
+        [
+          "C:\\Windows\\Fonts\\seguisb.ttf",
+          1949696
+        ],
+        [
+          "C:\\Windows\\Fonts\\times.ttf",
+          2392064
+        ],
+        [
+          "C:\\Windows\\Fonts\\cambria.ttc",
+          3588096
+        ],
+        [
+          "C:\\Windows\\Fonts\\consola.ttf",
+          925696
+        ],
+        [
+          "C:\\Windows\\Fonts\\cour.ttf",
+          1613824
+        ],
+        [
+          "C:\\Windows\\Fonts\\msyh.ttc",
+          39403520
+        ],
+        [
+          "C:\\Windows\\Fonts\\tahoma.ttf",
+          942080
+        ],
+        [
+          "C:\\Windows\\Fonts\\micross.ttf",
+          876544
+        ],
+        [
+          "C:\\Windows\\Fonts\\pala.ttf",
+          475136
+        ],
+        [
+          "C:\\Windows\\Fonts\\msgothic.ttc",
+          17981440
+        ],
+        [
+          "C:\\Windows\\Fonts\\consolab.ttf",
+          802816
+        ],
+        [
+          "C:\\Windows\\Fonts\\consolai.ttf",
+          942080
+        ],
+        [
+          "C:\\Windows\\Fonts\\seguisbi.ttf",
+          917504
+        ],
+        [
+          "C:\\Windows\\Fonts\\segoeuii.ttf",
+          1064960
+        ],
+        [
+          "C:\\Windows\\Fonts\\seguisym.ttf",
+          4915200
+        ],
+        [
+          "C:\\Windows\\Fonts\\seguiemj.ttf",
+          4145152
+        ],
+        [
+          "C:\\Windows\\Fonts\\simsun.ttc",
+          18010112
+        ],
+        [
+          "C:\\Windows\\Fonts\\arialbd.ttf",
+          1966080
+        ],
+        [
+          "C:\\Windows\\Fonts\\timesbd.ttf",
+          2359296
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\Cursor.exe",
+          195088384
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\ffmpeg.dll",
+          3911680
+        ],
+        [
+          "C:\\Windows\\System32\\winspool.drv",
+          675840
+        ],
+        [
+          "C:\\Windows\\System32\\dbgcore.dll",
+          212992
+        ],
+        [
+          "C:\\Windows\\System32\\secur32.dll",
+          49152
+        ],
+        [
+          "C:\\Windows\\System32\\DWrite.dll",
+          2617344
+        ],
+        [
+          "C:\\Windows\\System32\\dhcpcsvc.dll",
+          118784
+        ],
+        [
+          "C:\\Windows\\System32\\winmm.dll",
+          159744
+        ],
+        [
+          "C:\\Windows\\System32\\winhttp.dll",
+          1089536
+        ],
+        [
+          "C:\\Windows\\System32\\dbghelp.dll",
+          1982464
+        ],
+        [
+          "C:\\Windows\\System32\\version.dll",
+          40960
+        ],
+        [
+          "C:\\Windows\\System32\\umpdc.dll",
+          73728
+        ],
+        [
+          "C:\\Windows\\System32\\IPHLPAPI.DLL",
+          241664
+        ],
+        [
+          "C:\\Windows\\System32\\powrprof.dll",
+          307200
+        ],
+        [
+          "C:\\Windows\\System32\\mswsock.dll",
+          434176
+        ],
+        [
+          "C:\\Windows\\System32\\msasn1.dll",
+          73728
+        ],
+        [
+          "C:\\Windows\\System32\\dpapi.dll",
+          40960
+        ],
+        [
+          "C:\\Windows\\System32\\sspicli.dll",
+          204800
+        ],
+        [
+          "C:\\Windows\\System32\\userenv.dll",
+          188416
+        ],
+        [
+          "C:\\Windows\\System32\\ucrtbase.dll",
+          1048576
+        ],
+        [
+          "C:\\Windows\\System32\\gdi32full.dll",
+          1155072
+        ],
+        [
+          "C:\\Windows\\System32\\win32u.dll",
+          139264
+        ],
+        [
+          "C:\\Windows\\System32\\KernelBase.dll",
+          3104768
+        ],
+        [
+          "C:\\Windows\\System32\\msvcp_win.dll",
+          643072
+        ],
+        [
+          "C:\\Windows\\System32\\bcryptprimitives.dll",
+          532480
+        ],
+        [
+          "C:\\Windows\\System32\\crypt32.dll",
+          1429504
+        ],
+        [
+          "C:\\Windows\\System32\\wintrust.dll",
+          421888
+        ],
+        [
+          "C:\\Windows\\System32\\kernel32.dll",
+          774144
+        ],
+        [
+          "C:\\Windows\\System32\\sechost.dll",
+          638976
+        ],
+        [
+          "C:\\Windows\\System32\\rpcrt4.dll",
+          1204224
+        ],
+        [
+          "C:\\Windows\\System32\\msvcrt.dll",
+          647168
+        ],
+        [
+          "C:\\Windows\\System32\\gdi32.dll",
+          180224
+        ],
+        [
+          "C:\\Windows\\System32\\shell32.dll",
+          7622656
+        ],
+        [
+          "C:\\Windows\\System32\\imm32.dll",
+          196608
+        ],
+        [
+          "C:\\Windows\\System32\\oleaut32.dll",
+          839680
+        ],
+        [
+          "C:\\Windows\\System32\\combase.dll",
+          3489792
+        ],
+        [
+          "C:\\Windows\\System32\\user32.dll",
+          1695744
+        ],
+        [
+          "C:\\Windows\\System32\\SHCore.dll",
+          708608
+        ],
+        [
+          "C:\\Windows\\System32\\ws2_32.dll",
+          438272
+        ],
+        [
+          "C:\\Windows\\System32\\ntdll.dll",
+          2064384
+        ]
+      ],
+      "connections": [],
+      "open_files": [
+        {
+          "path": "C:\\Windows\\Fonts\\consolab.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\seguiemj.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\segoeuisl.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\tahoma.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\micross.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\cambria.ttc",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\ariali.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\chrome_200_percent.pak",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\segoeuil.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\v8_context_snapshot.bin",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\consolai.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\arialbd.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\chrome_100_percent.pak",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\timesbi.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\seguisli.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\courbd.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\timesi.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\seguisbi.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\segoeuii.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\resources.pak",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\seguibl.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\seguisym.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\segoeui.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\msyhbd.ttc",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\ariblk.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\consola.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\seguili.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\icudtl.dat",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Program Files\\WindowsApps\\Microsoft.LanguageExperiencePackru-RU_19041.80.272.0_neutral__8wekyb3d8bbwe\\Windows\\System32\\ru-RU\\mswsock.dll.mui",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\arialbi.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\msgothic.ttc",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\palabi.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\tahomabd.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\couri.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\consolaz.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\palai.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\segoeuib.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\l_10646.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\segoeuiz.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\times.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\seguisb.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\seguibli.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\simsun.ttc",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\msyhl.ttc",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\arial.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\timesbd.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\locales\\en-US.pak",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\pala.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Local\\Temp\\bc55aa4a-e545-431f-a2ed-9482041f5144.tmp",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\cour.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\palab.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\msyh.ttc",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\courbi.ttf",
+          "fd": -1
+        }
+      ],
+      "environment": {
+        "CHROME_CRASHPAD_PIPE_NAME": "\\\\.\\pipe\\crashpad_6436_RBHUSEVGGDEERGKF",
+        "LOCALAPPDATA": "C:\\Users\\ttt79\\AppData\\Local",
+        "PATH": "C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Git\\cmd;C:\\Users\\ttt79\\AppData\\Local\\Programs\\Python\\Python313;C:\\Users\\ttt79\\AppData\\Local\\Programs\\Python\\Python313\\Scripts;C:\\Users\\ttt79\\AppData\\Local\\Programs\\Python\\Launcher\\;c:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\resources\\app\\codeBin;C:\\Users\\ttt79\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin;C:\\Users\\ttt79\\AppData\\Roaming\\npm;",
+        "SYSTEMDRIVE": "C:",
+        "SYSTEMROOT": "C:\\Windows",
+        "TEMP": "C:\\Users\\ttt79\\AppData\\Local\\Temp",
+        "TMP": "C:\\Users\\ttt79\\AppData\\Local\\Temp"
+      },
+      "file_signature": {
+        "signed": false,
+        "publisher": "Unknown",
+        "trusted": false
+      },
+      "file_hash": "869990ca793bb2c0df8f23a3b077cc29288fa8035c9aa8d24571d63daf3d1d6d",
+      "parent_process": {
+        "pid": 6436,
+        "name": "Cursor.exe",
+        "exe": "C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\Cursor.exe"
+      },
+      "child_processes": [],
+      "security_info": {
+        "error": "tuple indices must be integers or slices, not str"
+      },
+      "performance_info": {
+        "cpu_times": {
+          "user": 6259.53125,
+          "system": 262.828125,
+          "children_user": 0.0,
+          "children_system": 0.0
+        },
+        "io_counters": {
+          "read_count": 2405869,
+          "write_count": 2128984,
+          "read_bytes": 4628861724,
+          "write_bytes": 16632910155
+        }
+      }
+    },
+    "9360": {
+      "pid": 9360,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": [
+        "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+        "--type=renderer",
+        "--video-capture-use-gpu-memory-buffer",
+        "--lang=ru",
+        "--device-scale-factor=1",
+        "--num-raster-threads=3",
+        "--enable-main-frame-before-activation",
+        "--renderer-client-id=56",
+        "--time-ticks-at-unix-epoch=-1755335861023532",
+        "--launch-time-ticks=5385664815",
+        "--metrics-shmem-handle=8540,i,14033087301120641729,17349673693624661567,2097152",
+        "--field-trial-handle=2148,i,12560880597065734715,11524155254502399320,262144",
+        "--variations-seed-version=20250815-130033.239000",
+        "--mojo-platform-channel-handle=7436",
+        "/prefetch:1"
+      ],
+      "create_time": 1755341246.690552,
+      "status": "running",
+      "cpu_percent": 0.0,
+      "memory_percent": 2.4011426676017,
+      "memory_info": {
+        "rss": 308961280,
+        "vms": 407666688,
+        "num_page_faults": 536580,
+        "peak_wset": 422711296,
+        "wset": 308961280,
+        "peak_paged_pool": 737720,
+        "paged_pool": 700600,
+        "peak_nonpaged_pool": 33640,
+        "nonpaged_pool": 25944,
+        "pagefile": 407666688,
+        "peak_pagefile": 504942592,
+        "private": 407666688
+      },
+      "num_threads": 17,
+      "num_handles": 342,
+      "nice": 64,
+      "ionice": 2,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "memory_maps": [
+        [
+          "C:\\Windows\\System32\\locale.nls",
+          823296
+        ],
+        [
+          "C:\\Windows\\Globalization\\Sorting\\SortDefault.nls",
+          3375104
+        ],
+        [
+          "C:\\Program Files\\Google\\Chrome\\Application\\139.0.7258.128\\icudtl.dat",
+          10469376
+        ],
+        [
+          "C:\\Program Files\\Google\\Chrome\\Application\\139.0.7258.128\\v8_context_snapshot.bin",
+          712704
+        ],
+        [
+          "C:\\Program Files\\Google\\Chrome\\Application\\139.0.7258.128\\chrome_100_percent.pak",
+          1011712
+        ],
+        [
+          "C:\\Program Files\\Google\\Chrome\\Application\\139.0.7258.128\\chrome_200_percent.pak",
+          1921024
+        ],
+        [
+          "C:\\Program Files\\Google\\Chrome\\Application\\139.0.7258.128\\Locales\\ru.pak",
+          970752
+        ],
+        [
+          "C:\\Program Files\\Google\\Chrome\\Application\\139.0.7258.128\\resources.pak",
+          12124160
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Google\\Chrome\\User Data\\optimization_guide_model_store\\25\\DC3E7836E4D434CA\\9410B13B8B3895A7\\visual_model_desktop.tflite",
+          3452928
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Google\\Chrome\\User Data\\Subresource Filter\\Indexed Rules\\37\\9.58.0\\Ruleset Data",
+          139264
+        ],
+        [
+          "C:\\Windows\\Fonts\\times.ttf",
+          2392064
+        ],
+        [
+          "C:\\Windows\\Fonts\\arial.ttf",
+          2080768
+        ],
+        [
+          "C:\\Windows\\Fonts\\arialbd.ttf",
+          1966080
+        ],
+        [
+          "C:\\Windows\\Fonts\\segoeui.ttf",
+          958464
+        ],
+        [
+          "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+          3166208
+        ],
+        [
+          "C:\\Program Files\\Google\\Chrome\\Application\\139.0.7258.128\\chrome.dll",
+          257609728
+        ],
+        [
+          "C:\\Program Files\\Google\\Chrome\\Application\\139.0.7258.128\\chrome_elf.dll",
+          1748992
+        ],
+        [
+          "C:\\Windows\\System32\\winspool.drv",
+          675840
+        ],
+        [
+          "C:\\Windows\\System32\\secur32.dll",
+          49152
+        ],
+        [
+          "C:\\Windows\\System32\\DWrite.dll",
+          2617344
+        ],
+        [
+          "C:\\Windows\\System32\\dhcpcsvc.dll",
+          118784
+        ],
+        [
+          "C:\\Windows\\System32\\winmm.dll",
+          159744
+        ],
+        [
+          "C:\\Windows\\System32\\winhttp.dll",
+          1089536
+        ],
+        [
+          "C:\\Windows\\System32\\dbghelp.dll",
+          1982464
+        ],
+        [
+          "C:\\Windows\\System32\\version.dll",
+          40960
+        ],
+        [
+          "C:\\Windows\\System32\\IPHLPAPI.DLL",
+          241664
+        ],
+        [
+          "C:\\Windows\\System32\\msasn1.dll",
+          73728
+        ],
+        [
+          "C:\\Windows\\System32\\dpapi.dll",
+          40960
+        ],
+        [
+          "C:\\Windows\\System32\\sspicli.dll",
+          204800
+        ],
+        [
+          "C:\\Windows\\System32\\userenv.dll",
+          188416
+        ],
+        [
+          "C:\\Windows\\System32\\ucrtbase.dll",
+          1048576
+        ],
+        [
+          "C:\\Windows\\System32\\KernelBase.dll",
+          3104768
+        ],
+        [
+          "C:\\Windows\\System32\\msvcp_win.dll",
+          643072
+        ],
+        [
+          "C:\\Windows\\System32\\bcryptprimitives.dll",
+          532480
+        ],
+        [
+          "C:\\Windows\\System32\\crypt32.dll",
+          1429504
+        ],
+        [
+          "C:\\Windows\\System32\\wintrust.dll",
+          421888
+        ],
+        [
+          "C:\\Windows\\System32\\kernel32.dll",
+          774144
+        ],
+        [
+          "C:\\Windows\\System32\\sechost.dll",
+          638976
+        ],
+        [
+          "C:\\Windows\\System32\\rpcrt4.dll",
+          1204224
+        ],
+        [
+          "C:\\Windows\\System32\\msvcrt.dll",
+          647168
+        ],
+        [
+          "C:\\Windows\\System32\\advapi32.dll",
+          716800
+        ],
+        [
+          "C:\\Windows\\System32\\oleaut32.dll",
+          839680
+        ],
+        [
+          "C:\\Windows\\System32\\combase.dll",
+          3489792
+        ],
+        [
+          "C:\\Windows\\System32\\SHCore.dll",
+          708608
+        ],
+        [
+          "C:\\Windows\\System32\\ws2_32.dll",
+          438272
+        ],
+        [
+          "C:\\Windows\\System32\\ntdll.dll",
+          2064384
+        ]
+      ],
+      "connections": [],
+      "open_files": [
+        {
+          "path": "C:\\Windows\\Fonts\\segoeuisl.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\139.0.7258.128\\chrome_100_percent.pak",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\139.0.7258.128\\icudtl.dat",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\ariali.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\segoeuil.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\consolai.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\arialbd.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\timesbi.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\seguisli.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\timesi.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Local\\Temp\\3527550b-d8ed-403c-a966-fa49f6eafcf4.tmp",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\seguisbi.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\segoeuii.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\seguibl.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Local\\Google\\Chrome\\User Data\\optimization_guide_model_store\\25\\DC3E7836E4D434CA\\9410B13B8B3895A7\\visual_model_desktop.tflite",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\segoeui.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\139.0.7258.128\\Locales\\ru.pak",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Users\\ttt79\\AppData\\Local\\Google\\Chrome\\User Data\\Subresource Filter\\Indexed Rules\\37\\9.58.0\\Ruleset Data",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\ariblk.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\139.0.7258.128\\chrome_200_percent.pak",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\consola.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\seguili.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\arialbi.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\139.0.7258.128\\v8_context_snapshot.bin",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\139.0.7258.128\\resources.pak",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\consolaz.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\segoeuib.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\segoeuiz.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\times.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\seguisb.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\seguibli.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\arial.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\timesbd.ttf",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\consolab.ttf",
+          "fd": -1
+        }
+      ],
+      "environment": {
+        "CHROME_CRASHPAD_PIPE_NAME": "\\\\.\\pipe\\crashpad_6352_GZTGOONVCFLAMGPQ",
+        "LOCALAPPDATA": "C:\\Users\\ttt79\\AppData\\Local",
+        "PATH": "C:\\Program Files\\Google\\Chrome\\Application;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Git\\cmd;C:\\Users\\ttt79\\AppData\\Local\\Programs\\Python\\Launcher\\;c:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\resources\\app\\codeBin;C:\\Users\\ttt79\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin;C:\\Users\\ttt79\\AppData\\Roaming\\npm",
+        "SYSTEMDRIVE": "C:",
+        "SYSTEMROOT": "C:\\Windows",
+        "TEMP": "C:\\Users\\ttt79\\AppData\\Local\\Temp",
+        "TMP": "C:\\Users\\ttt79\\AppData\\Local\\Temp"
+      },
+      "file_signature": {
+        "signed": true,
+        "publisher": "CN=Google LLC, O=Google LLC, L=Mountain View, S=California, C=US, SERIALNUMBER=3582691, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Delaware, OID.1.3.6.1.4.1.311.60.2.1.3=US",
+        "trusted": true
+      },
+      "file_hash": "e5b3bee5a0990a89349ded78febb84cde8e3604787cf59a85ce8930ae298cb05",
+      "parent_process": {
+        "pid": 6352,
+        "name": "chrome.exe",
+        "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      },
+      "child_processes": [],
+      "security_info": {
+        "error": "tuple indices must be integers or slices, not str"
+      },
+      "performance_info": {
+        "cpu_times": {
+          "user": 46.09375,
+          "system": 5.015625,
+          "children_user": 0.0,
+          "children_system": 0.0
+        },
+        "io_counters": {
+          "read_count": 31175,
+          "write_count": 35003,
+          "read_bytes": 8505999,
+          "write_bytes": 28640138
+        }
+      }
+    },
+    "10460": {
+      "pid": 10460,
+      "name": "FastUnlocker_Professional.exe",
+      "exe": "C:\\Users\\ttt79\\Downloads\\FastUnlock\\dist\\FastUnlocker_Professional.exe",
+      "cmdline": [
+        "C:\\Users\\ttt79\\Downloads\\FastUnlock\\dist\\FastUnlocker_Professional.exe"
+      ],
+      "create_time": 1755350244.936669,
+      "status": "running",
+      "cpu_percent": 0.0,
+      "memory_percent": 0.35245196361773856,
+      "memory_info": {
+        "rss": 45350912,
+        "vms": 26877952,
+        "num_page_faults": 120791,
+        "peak_wset": 235667456,
+        "wset": 45350912,
+        "peak_paged_pool": 251376,
+        "paged_pool": 237936,
+        "peak_nonpaged_pool": 23552,
+        "nonpaged_pool": 20832,
+        "pagefile": 26877952,
+        "peak_pagefile": 217718784,
+        "private": 26877952
+      },
+      "num_threads": 4,
+      "num_handles": 215,
+      "nice": 32,
+      "ionice": 2,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "memory_maps": [
+        [
+          "C:\\Windows\\System32\\locale.nls",
+          823296
+        ],
+        [
+          "C:\\Program Files\\WindowsApps\\Microsoft.LanguageExperiencePackru-RU_19041.80.272.0_neutral__8wekyb3d8bbwe\\Windows\\System32\\ru-RU\\KernelBase.dll.mui",
+          1372160
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\python3.dll",
+          65536
+        ],
+        [
+          "C:\\Windows\\Globalization\\Sorting\\SortDefault.nls",
+          3375104
+        ],
+        [
+          "C:\\Windows\\System32\\sfc.dll",
+          12288
+        ],
+        [
+          "C:\\Windows\\System32\\security.dll",
+          12288
+        ],
+        [
+          "C:\\Windows\\Fonts\\StaticCache.dat",
+          19267584
+        ],
+        [
+          "C:\\Users\\ttt79\\Downloads\\FastUnlock\\dist\\FastUnlocker_Professional.exe",
+          376832
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\libcrypto-3.dll",
+          5255168
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\python313.dll",
+          6639616
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\tcl86t.dll",
+          1851392
+        ],
+        [
+          "C:\\Windows\\System32\\sfc_os.dll",
+          73728
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\tk86t.dll",
+          1593344
+        ],
+        [
+          "C:\\Windows\\WinSxS\\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.3636_none_60b6a03d71f818d5\\comctl32.dll",
+          2727936
+        ],
+        [
+          "C:\\Windows\\System32\\netapi32.dll",
+          102400
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\win32\\win32crypt.pyd",
+          139264
+        ],
+        [
+          "C:\\Windows\\System32\\pdh.dll",
+          299008
+        ],
+        [
+          "C:\\Windows\\System32\\ntdsapi.dll",
+          172032
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\win32\\win32service.pyd",
+          81920
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\win32\\win32security.pyd",
+          155648
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\win32\\win32file.pyd",
+          159744
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\pywin32_system32\\pywintypes313.dll",
+          151552
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\_hashlib.pyd",
+          73728
+        ],
+        [
+          "C:\\Windows\\System32\\secur32.dll",
+          49152
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\win32\\win32api.pyd",
+          147456
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\win32\\win32process.pyd",
+          69632
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\psutil\\_psutil_windows.pyd",
+          81920
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\_socket.pyd",
+          90112
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\zlib1.dll",
+          167936
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\_lzma.pyd",
+          159744
+        ],
+        [
+          "C:\\Windows\\System32\\samcli.dll",
+          102400
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\VCRUNTIME140_1.dll",
+          49152
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\_tkinter.pyd",
+          69632
+        ],
+        [
+          "C:\\Windows\\System32\\TextShaping.dll",
+          704512
+        ],
+        [
+          "C:\\Windows\\System32\\TextInputFramework.dll",
+          1019904
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\select.pyd",
+          36864
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\_bz2.pyd",
+          90112
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\_ctypes.pyd",
+          139264
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\libffi-8.dll",
+          45056
+        ],
+        [
+          "C:\\Windows\\System32\\version.dll",
+          40960
+        ],
+        [
+          "C:\\Windows\\System32\\wtsapi32.dll",
+          81920
+        ],
+        [
+          "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\VCRUNTIME140.dll",
+          122880
+        ],
+        [
+          "C:\\Windows\\System32\\WinTypes.dll",
+          1396736
+        ],
+        [
+          "C:\\Windows\\System32\\CoreUIComponents.dll",
+          3518464
+        ],
+        [
+          "C:\\Windows\\System32\\CoreMessaging.dll",
+          991232
+        ],
+        [
+          "C:\\Windows\\System32\\apphelp.dll",
+          589824
+        ],
+        [
+          "C:\\Windows\\System32\\uxtheme.dll",
+          647168
+        ],
+        [
+          "C:\\Windows\\System32\\kernel.appcore.dll",
+          73728
+        ],
+        [
+          "C:\\Windows\\System32\\ntmarta.dll",
+          208896
+        ],
+        [
+          "C:\\Windows\\System32\\umpdc.dll",
+          73728
+        ],
+        [
+          "C:\\Windows\\System32\\IPHLPAPI.DLL",
+          241664
+        ],
+        [
+          "C:\\Windows\\System32\\netutils.dll",
+          49152
+        ],
+        [
+          "C:\\Windows\\System32\\powrprof.dll",
+          307200
+        ],
+        [
+          "C:\\Windows\\System32\\logoncli.dll",
+          274432
+        ],
+        [
+          "C:\\Windows\\System32\\mswsock.dll",
+          434176
+        ],
+        [
+          "C:\\Windows\\System32\\sspicli.dll",
+          204800
+        ],
+        [
+          "C:\\Windows\\System32\\userenv.dll",
+          188416
+        ],
+        [
+          "C:\\Windows\\System32\\ucrtbase.dll",
+          1048576
+        ],
+        [
+          "C:\\Windows\\System32\\gdi32full.dll",
+          1155072
+        ],
+        [
+          "C:\\Windows\\System32\\win32u.dll",
+          139264
+        ],
+        [
+          "C:\\Windows\\System32\\KernelBase.dll",
+          3104768
+        ],
+        [
+          "C:\\Windows\\System32\\bcrypt.dll",
+          159744
+        ],
+        [
+          "C:\\Windows\\System32\\msvcp_win.dll",
+          643072
+        ],
+        [
+          "C:\\Windows\\System32\\bcryptprimitives.dll",
+          532480
+        ],
+        [
+          "C:\\Windows\\System32\\crypt32.dll",
+          1429504
+        ],
+        [
+          "C:\\Windows\\System32\\shlwapi.dll",
+          348160
+        ],
+        [
+          "C:\\Windows\\System32\\kernel32.dll",
+          774144
+        ],
+        [
+          "C:\\Windows\\System32\\sechost.dll",
+          638976
+        ],
+        [
+          "C:\\Windows\\System32\\comdlg32.dll",
+          892928
+        ],
+        [
+          "C:\\Windows\\System32\\rpcrt4.dll",
+          1204224
+        ],
+        [
+          "C:\\Windows\\System32\\msvcrt.dll",
+          647168
+        ],
+        [
+          "C:\\Windows\\System32\\gdi32.dll",
+          180224
+        ],
+        [
+          "C:\\Windows\\System32\\advapi32.dll",
+          716800
+        ],
+        [
+          "C:\\Windows\\System32\\shell32.dll",
+          7622656
+        ],
+        [
+          "C:\\Windows\\System32\\msctf.dll",
+          1130496
+        ],
+        [
+          "C:\\Windows\\System32\\nsi.dll",
+          32768
+        ],
+        [
+          "C:\\Windows\\System32\\imm32.dll",
+          196608
+        ],
+        [
+          "C:\\Windows\\System32\\oleaut32.dll",
+          839680
+        ],
+        [
+          "C:\\Windows\\System32\\combase.dll",
+          3489792
+        ],
+        [
+          "C:\\Windows\\System32\\user32.dll",
+          1695744
+        ],
+        [
+          "C:\\Windows\\System32\\ole32.dll",
+          1224704
+        ],
+        [
+          "C:\\Windows\\System32\\SHCore.dll",
+          708608
+        ],
+        [
+          "C:\\Windows\\System32\\ws2_32.dll",
+          438272
+        ],
+        [
+          "C:\\Windows\\System32\\psapi.dll",
+          32768
+        ],
+        [
+          "C:\\Windows\\System32\\ntdll.dll",
+          2064384
+        ]
+      ],
+      "connections": [],
+      "open_files": [
+        {
+          "path": "C:\\Program Files\\WindowsApps\\Microsoft.LanguageExperiencePackru-RU_19041.80.272.0_neutral__8wekyb3d8bbwe\\Windows\\System32\\ru-RU\\KernelBase.dll.mui",
+          "fd": -1
+        },
+        {
+          "path": "C:\\Windows\\Fonts\\StaticCache.dat",
+          "fd": -1
+        }
+      ],
+      "environment": {
+        "ALLUSERSPROFILE": "C:\\ProgramData",
+        "APPDATA": "C:\\Users\\ttt79\\AppData\\Roaming",
+        "COMMONPROGRAMFILES": "C:\\Program Files\\Common Files",
+        "COMMONPROGRAMFILES(X86)": "C:\\Program Files (x86)\\Common Files",
+        "COMMONPROGRAMW6432": "C:\\Program Files\\Common Files",
+        "COMPUTERNAME": "DESKTOP-0UA28IS",
+        "COMSPEC": "C:\\Windows\\system32\\cmd.exe",
+        "DRIVERDATA": "C:\\Windows\\System32\\Drivers\\DriverData",
+        "HOME": "C:\\Users\\ttt79",
+        "HOMEDRIVE": "C:",
+        "HOMEPATH": "\\Users\\ttt79",
+        "LOCALAPPDATA": "C:\\Users\\ttt79\\AppData\\Local",
+        "LOGONSERVER": "\\\\DESKTOP-0UA28IS",
+        "NUMBER_OF_PROCESSORS": "6",
+        "ONEDRIVE": "C:\\Users\\ttt79\\OneDrive",
+        "ONEDRIVECONSUMER": "C:\\Users\\ttt79\\OneDrive",
+        "OS": "Windows_NT",
+        "PATH": "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\pywin32_system32;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files\\nodejs\\;C:\\Program Files\\Git\\cmd;C:\\Users\\ttt79\\AppData\\Local\\Programs\\Python\\Python313;C:\\Users\\ttt79\\AppData\\Local\\Programs\\Python\\Python313\\Scripts;C:\\Users\\ttt79\\AppData\\Local\\Programs\\Python\\Launcher\\;c:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\resources\\app\\codeBin;C:\\Users\\ttt79\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\ttt79\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin;C:\\Users\\ttt79\\AppData\\Roaming\\npm;",
+        "PATHEXT": ".COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC",
+        "PROCESSOR_ARCHITECTURE": "AMD64",
+        "PROCESSOR_IDENTIFIER": "AMD64 Family 21 Model 1 Stepping 2, AuthenticAMD",
+        "PROCESSOR_LEVEL": "21",
+        "PROCESSOR_REVISION": "0102",
+        "PROGRAMDATA": "C:\\ProgramData",
+        "PROGRAMFILES": "C:\\Program Files",
+        "PROGRAMFILES(X86)": "C:\\Program Files (x86)",
+        "PROGRAMW6432": "C:\\Program Files",
+        "PSMODULEPATH": "C:\\Program Files\\WindowsPowerShell\\Modules;C:\\Windows\\system32\\WindowsPowerShell\\v1.0\\Modules",
+        "PUBLIC": "C:\\Users\\Public",
+        "SESSIONNAME": "Console",
+        "SYSTEMDRIVE": "C:",
+        "SYSTEMROOT": "C:\\Windows",
+        "TCL_LIBRARY": "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\_tcl_data",
+        "TEMP": "C:\\Users\\ttt79\\AppData\\Local\\Temp",
+        "TK_LIBRARY": "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882\\_tk_data",
+        "TMP": "C:\\Users\\ttt79\\AppData\\Local\\Temp",
+        "USERDOMAIN": "DESKTOP-0UA28IS",
+        "USERDOMAIN_ROAMINGPROFILE": "DESKTOP-0UA28IS",
+        "USERNAME": "ttt79",
+        "USERPROFILE": "C:\\Users\\ttt79",
+        "WINDIR": "C:\\Windows",
+        "_PYI_APPLICATION_HOME_DIR": "C:\\Users\\ttt79\\AppData\\Local\\Temp\\_MEI105882",
+        "_PYI_ARCHIVE_FILE": "C:\\Users\\ttt79\\Downloads\\FastUnlock\\dist\\FastUnlocker_Professional.exe",
+        "_PYI_PARENT_PROCESS_LEVEL": "1",
+        "__COMPAT_LAYER": "DetectorsAppHealth"
+      },
+      "file_signature": {
+        "signed": false,
+        "publisher": "Not signed",
+        "trusted": false
+      },
+      "file_hash": "db54e306a44b425fa4861c94a02fd81509c83ed1ca7c7be864a3825087b1e0c8",
+      "parent_process": {
+        "pid": 10588,
+        "name": "FastUnlocker_Professional.exe",
+        "exe": "C:\\Users\\ttt79\\Downloads\\FastUnlock\\dist\\FastUnlocker_Professional.exe"
+      },
+      "child_processes": [],
+      "security_info": {
+        "error": "tuple indices must be integers or slices, not str"
+      },
+      "performance_info": {
+        "cpu_times": {
+          "user": 3.5,
+          "system": 12.484375,
+          "children_user": 0.0,
+          "children_system": 0.0
+        },
+        "io_counters": {
+          "read_count": 1140,
+          "write_count": 0,
+          "read_bytes": 399618991,
+          "write_bytes": 0
+        }
+      }
+    }
+  }
+}
